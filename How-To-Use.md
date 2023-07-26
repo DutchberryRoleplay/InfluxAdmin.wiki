@@ -1,0 +1,1 @@
+You should find a folder called "Config" go into that folder, scroll all the way down until you find "local admins {}" add your names in there! it's that easy!
