@@ -1,0 +1,5 @@
+Welcome to the InfluxAdmin Documentation!
+
+Here we will teach you how to use InfluxAdmin!
+
+First, Get our Roblox Model Here:
